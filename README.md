@@ -58,15 +58,9 @@ It stays out of the way for a one-line change, a bug fix, or work that a spec al
 /plugin install goal-tree@goal-tree
 ```
 
-**Or clone it** into your skills directory (any Claude agent):
-
-```bash
-# personal (all projects)
-git clone https://github.com/SummerRiversound/goal-tree ~/.claude/skills/goal-tree
-
-# or shared with a project
-git clone https://github.com/SummerRiversound/goal-tree .claude/skills/goal-tree
-```
+**Or add it to your skills directory** (any Claude agent): put this repository's
+`SKILL.md` in a folder named `goal-tree` under `~/.claude/skills/` for all your
+projects, or under `.claude/skills/` in one project to share it with your team.
 
 **Cursor / other agents**: paste the steps from [`SKILL.md`](./SKILL.md) into your rules file. Nothing in them depends on a specific tool.
 
