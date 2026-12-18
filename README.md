@@ -1,5 +1,7 @@
 # goal-tree
 
+**English** | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md) | [Português](README.pt-BR.md) | [Deutsch](README.de.md) | [Français](README.fr.md)
+
 **Your coding agent starts a big job by charging at the first task it sees.** Ask it to "launch the app" or "move the wiki off Notion" and it writes code before anyone has agreed what done looks like, which pieces are truly needed, or what comes first. This skill makes it stop and build the plan *with you*: a top goal, the goals under it, and an ordered list of milestones you can check.
 
 ---
