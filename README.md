@@ -2,8 +2,6 @@
 
 **Your coding agent starts a big job by charging at the first task it sees.** Ask it to "launch the app" or "move the wiki off Notion" and it writes code before anyone has agreed what done looks like, which pieces are truly needed, or what comes first. This skill makes it stop and build the plan *with you*: a top goal, the goals under it, and an ordered list of milestones you can check.
 
-![skill](https://img.shields.io/badge/type-agent%20skill-3d5a99) ![works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20any%20agent-2f8f5b) ![license](https://img.shields.io/badge/license-MIT-555) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/riversound)
-
 ---
 
 ## What it looks like
@@ -78,8 +76,6 @@ Issues and PRs are welcome, especially example requests where the agent should h
 ## Support
 
 If this skill saves you time, you can [buy me a coffee](https://ko-fi.com/riversound). Thank you!
-
-<a href="https://ko-fi.com/riversound"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="36"></a>
 
 ## License
 
