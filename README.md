@@ -11,7 +11,7 @@ You say: *"I want to build a habit-tracking app and get it on the Play Store."*
 The agent doesn't start coding. It reads the repo, sees the goal is clear, and proposes a draft:
 
 ```
-Top goal: Habit app live on the Play Store — done signal: installable from a store link
+Top goal: Habit app live on the Play Store — done signal: anyone can get it from a store link
 
 - in order to: 1. A user can track one habit end to end
     - in order to: 1.1 Create a habit and check it off      (guess: local storage only)
@@ -46,21 +46,6 @@ The result is saved as `goal-tree.md` next to your other planning docs, so the n
 The agent reaches for it on its own when a request names an **outcome** that will take several sessions or three or more ordered deliverables, for example launching, migrating, replacing a system, or building a new product. It also runs when you ask for goals, milestones, a roadmap, or "where do I start". Korean phrasing (목표, 마일스톤, 로드맵, 어디서부터) triggers it too.
 
 It stays out of the way for a one-line change, a bug fix, or work that a spec already decides.
-
-## Install
-
-**Claude Code**: install it as a plugin, so `/plugin update` keeps it current.
-
-```
-/plugin marketplace add https://github.com/SummerRiversound/goal-tree.git
-/plugin install goal-tree@goal-tree
-```
-
-**Or add it to your skills directory** (any Claude agent): put this repository's
-`SKILL.md` in a folder named `goal-tree` under `~/.claude/skills/` for all your
-projects, or under `.claude/skills/` in one project to share it with your team.
-
-**Cursor / other agents**: paste the steps from [`SKILL.md`](./SKILL.md) into your rules file. Nothing in them depends on a specific tool.
 
 ## References
 

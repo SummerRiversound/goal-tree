@@ -9,7 +9,7 @@ The tree is built **with** the user, not for them. Facts are yours to find; goal
 
 ## 1. Read the ground
 
-Before the first question, read what already answers some of it: the repo's CLAUDE.md or AGENTS.md, design and planning docs, linked issues, recent git log. Never ask the user for a fact a file or command can give.
+Before the first question, read what already answers some of it: the repo's agent instructions, design and planning docs, linked issues, recent git log. Never ask the user for a fact a file or command can give.
 
 Done when you can say, in one line each, what exists today and what the user asked for.
 
