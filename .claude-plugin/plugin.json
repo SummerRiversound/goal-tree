@@ -1,7 +1,7 @@
 {
   "name": "goal-tree",
   "displayName": "Goal Tree",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Before a big job, build the goal tree with the user: top goal, sub-goals, and ordered milestones you can check.",
   "author": {
     "name": "SummerRiversound",

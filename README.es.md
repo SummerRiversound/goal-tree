@@ -51,10 +51,10 @@ No se mete en un cambio de una línea, una corrección de bug ni un trabajo que 
 
 ## Referencias
 
-- H. William Dettmer, *The Logical Thinking Process*: el mapa de Objetivos Intermedios (IO), un árbol de objetivos construido sobre "para tener A, debemos tener B". Ver también [Thinking processes (theory of constraints)](https://en.wikipedia.org/wiki/Thinking_processes_(theory_of_constraints)).
-- Gojko Adzic, [*Impact Mapping*](https://www.impactmapping.org/): objetivos ligados a las personas cuyo comportamiento debe cambiar.
-- Anthropic, [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents): una lista completa de tareas que empieza fallando, se trabaja de una en una y se marca solo tras una verificación real.
-- La skill [`grilling`](https://github.com/mattpocock/skills) de Matt Pocock: las rondas de preguntas numeradas con una respuesta recomendada debajo de cada una.
+- H. William Dettmer, *The Logical Thinking Process*: el mapa de Objetivos Intermedios (IO), un árbol de objetivos construido sobre "para tener A, debemos tener B". Ver también Thinking processes (theory of constraints).
+- Gojko Adzic, *Impact Mapping*: objetivos ligados a las personas cuyo comportamiento debe cambiar.
+- Anthropic, Effective harnesses for long-running agents: una lista completa de tareas que empieza fallando, se trabaja de una en una y se marca solo tras una verificación real.
+- La skill `grilling` de Matt Pocock: las rondas de preguntas numeradas con una respuesta recomendada debajo de cada una.
 
 ## Contribuir
 
@@ -62,7 +62,7 @@ Issues y PRs son bienvenidos, sobre todo ejemplos de peticiones en las que el ag
 
 ## Apoyo
 
-Si esta skill te ahorra tiempo, puedes [invitarme a un café](https://ko-fi.com/riversound). ¡Gracias!
+Si esta skill te ahorra tiempo, puedes invitarme a un café. ¡Gracias!
 
 ## Licencia
 

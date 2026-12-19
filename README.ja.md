@@ -51,10 +51,10 @@
 
 ## 参考文献
 
-- H. William Dettmer, *The Logical Thinking Process*: 中間目標(IO)マップ。「A を得るには B が必要」で積み上げるゴールツリーです。[Thinking processes (theory of constraints)](https://en.wikipedia.org/wiki/Thinking_processes_(theory_of_constraints)) も参照してください。
-- Gojko Adzic, [*Impact Mapping*](https://www.impactmapping.org/): ゴールを、行動が変わるべき人たちと結びつけます。
-- Anthropic, [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents): すべてが未達成から始まるタスクリストを 1 つずつこなし、実際に確かめてからチェックします。
-- Matt Pocock の [`grilling`](https://github.com/mattpocock/skills) スキル: 質問に番号を振り、それぞれにおすすめの答えを添える質問ラウンドです。
+- H. William Dettmer, *The Logical Thinking Process*: 中間目標(IO)マップ。「A を得るには B が必要」で積み上げるゴールツリーです。Thinking processes (theory of constraints) も参照してください。
+- Gojko Adzic, *Impact Mapping*: ゴールを、行動が変わるべき人たちと結びつけます。
+- Anthropic, Effective harnesses for long-running agents: すべてが未達成から始まるタスクリストを 1 つずつこなし、実際に確かめてからチェックします。
+- Matt Pocock の `grilling` スキル: 質問に番号を振り、それぞれにおすすめの答えを添える質問ラウンドです。
 
 ## コントリビュート
 
@@ -62,7 +62,7 @@ Issue と PR を歓迎します。特に、エージェントがこのスキル�
 
 ## サポート
 
-このスキルで時間が浮いたら、[コーヒーをおごってください](https://ko-fi.com/riversound)。ありがとうございます!
+このスキルで時間が浮いたら、コーヒーをおごってください。ありがとうございます!
 
 ## ライセンス
 

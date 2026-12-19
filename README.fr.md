@@ -51,10 +51,10 @@ Il reste en retrait pour une modification d'une ligne, une correction de bug ou 
 
 ## Références
 
-- H. William Dettmer, *The Logical Thinking Process* : la carte des objectifs intermédiaires (IO), un arbre d'objectifs bâti sur « pour avoir A, il nous faut B ». Voir aussi [Thinking processes (theory of constraints)](https://en.wikipedia.org/wiki/Thinking_processes_(theory_of_constraints)).
-- Gojko Adzic, [*Impact Mapping*](https://www.impactmapping.org/) : des objectifs reliés aux personnes dont le comportement doit changer.
-- Anthropic, [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) : une liste de tâches complète qui démarre en échec, traitée un élément à la fois et cochée seulement après une vraie vérification.
-- Le skill [`grilling`](https://github.com/mattpocock/skills) de Matt Pocock : des séries de questions numérotées, avec une réponse recommandée sous chacune.
+- H. William Dettmer, *The Logical Thinking Process* : la carte des objectifs intermédiaires (IO), un arbre d'objectifs bâti sur « pour avoir A, il nous faut B ». Voir aussi Thinking processes (theory of constraints).
+- Gojko Adzic, *Impact Mapping* : des objectifs reliés aux personnes dont le comportement doit changer.
+- Anthropic, Effective harnesses for long-running agents : une liste de tâches complète qui démarre en échec, traitée un élément à la fois et cochée seulement après une vraie vérification.
+- Le skill `grilling` de Matt Pocock : des séries de questions numérotées, avec une réponse recommandée sous chacune.
 
 ## Contribuer
 
@@ -62,7 +62,7 @@ Issues et PR bienvenues, en particulier des exemples de demandes où l'agent aur
 
 ## Soutien
 
-Si ce skill vous fait gagner du temps, vous pouvez [m'offrir un café](https://ko-fi.com/riversound). Merci !
+Si ce skill vous fait gagner du temps, vous pouvez m'offrir un café. Merci !
 
 ## Licence
 
