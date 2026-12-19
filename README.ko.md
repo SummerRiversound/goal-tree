@@ -51,10 +51,10 @@
 
 ## 참고 자료
 
-- H. William Dettmer, *The Logical Thinking Process*: 중간 목표(IO) 지도. "A를 가지려면 B가 있어야 한다"로 쌓는 목표 트리입니다. [Thinking processes (theory of constraints)](https://en.wikipedia.org/wiki/Thinking_processes_(theory_of_constraints))도 참고하세요.
-- Gojko Adzic, [*Impact Mapping*](https://www.impactmapping.org/): 목표를 행동이 바뀌어야 하는 사람들과 잇습니다.
-- Anthropic, [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents): 모든 항목이 실패 상태로 시작하는 작업 목록을 한 번에 하나씩 처리하고, 실제로 확인한 뒤에만 체크합니다.
-- Matt Pocock의 [`grilling`](https://github.com/mattpocock/skills) 스킬: 질문마다 번호를 매기고 그 아래 추천 답을 다는 질문 방식입니다.
+- H. William Dettmer, *The Logical Thinking Process*: 중간 목표(IO) 지도. "A를 가지려면 B가 있어야 한다"로 쌓는 목표 트리입니다. Thinking processes (theory of constraints)도 참고하세요.
+- Gojko Adzic, *Impact Mapping*: 목표를 행동이 바뀌어야 하는 사람들과 잇습니다.
+- Anthropic, Effective harnesses for long-running agents: 모든 항목이 실패 상태로 시작하는 작업 목록을 한 번에 하나씩 처리하고, 실제로 확인한 뒤에만 체크합니다.
+- Matt Pocock의 `grilling` 스킬: 질문마다 번호를 매기고 그 아래 추천 답을 다는 질문 방식입니다.
 
 ## 기여
 
@@ -62,7 +62,7 @@
 
 ## 후원
 
-이 스킬로 시간을 아꼈다면 [커피 한 잔 사 주세요](https://ko-fi.com/riversound). 감사합니다!
+이 스킬로 시간을 아꼈다면 커피 한 잔 사 주세요. 감사합니다!
 
 ## 라이선스
 

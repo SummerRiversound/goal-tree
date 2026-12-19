@@ -51,10 +51,10 @@
 
 ## 參考資料
 
-- H. William Dettmer，*The Logical Thinking Process*：中間目標（IO）圖，一種以「要有 A，就必須有 B」建立的目標樹。另見 [Thinking processes (theory of constraints)](https://en.wikipedia.org/wiki/Thinking_processes_(theory_of_constraints))。
-- Gojko Adzic，[*Impact Mapping*](https://www.impactmapping.org/)：把目標和需要改變行為的人連在一起。
-- Anthropic，[Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)：一份所有項目都從「未通過」開始的完整任務清單，一次處理一項，只有真正驗證後才勾選。
-- Matt Pocock 的 [`grilling`](https://github.com/mattpocock/skills) 技能：替每個問題編號，並在下方附上建議答案的提問輪次。
+- H. William Dettmer，*The Logical Thinking Process*：中間目標（IO）圖，一種以「要有 A，就必須有 B」建立的目標樹。另見 Thinking processes (theory of constraints)。
+- Gojko Adzic，*Impact Mapping*：把目標和需要改變行為的人連在一起。
+- Anthropic，Effective harnesses for long-running agents：一份所有項目都從「未通過」開始的完整任務清單，一次處理一項，只有真正驗證後才勾選。
+- Matt Pocock 的 `grilling` 技能：替每個問題編號，並在下方附上建議答案的提問輪次。
 
 ## 參與貢獻
 
@@ -62,7 +62,7 @@
 
 ## 支持
 
-如果這個技能幫你省下時間，可以[請我喝杯咖啡](https://ko-fi.com/riversound)。謝謝！
+如果這個技能幫你省下時間，可以請我喝杯咖啡。謝謝！
 
 ## 授權
 
